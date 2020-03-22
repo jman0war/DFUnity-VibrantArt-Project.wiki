@@ -14,10 +14,10 @@ I am a hobby artist working in both traditional and digital media.
 
 #### Process Overview:
 1. [View and Export source files for repainting](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#1-view-and-export-source-files)
-2. Scale source files
-3. Import source files into ArtRage
-4. Digitally Paint
-5. Place final images into DFUnity
+2. [Scale source files](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#2-scale-source-files-in-photoshop)
+3. [Import source files into ArtRage](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#3-import-scaled-up-source-file-into-artrage)
+4. [Digitally Paint](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#4-digitally-paint-in-artrage)
+5. [Place final images into DFUnity](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#5-place-final-image-into-dfunity-folder)
 -------------------------
 
 ### 1. View and Export source files ###
