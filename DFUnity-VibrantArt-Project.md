@@ -17,9 +17,9 @@ I am a hobby artist working in both traditional and digital media.
 2. Scale source files
 3. Import source files into ArtRage
 4. Digitally Paint
-5. Place painted files into DFUnity
+5. Place final images into DFUnity
 -------------------------
-### Acquire Source Files for Repainting
+### 1. Acquire Source Files for Repainting
 
 View and export Daggerfall image source files using [DFImaging](https://www.dfworkshop.net/downloads/daggerfall-imaging/).   
 Scale them and save them into project directory.
@@ -32,7 +32,7 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
   
 
 
-### Scale source files in Photoshop ###
+### 2. Scale source files in Photoshop ###
 
 * In Photoshop, or other image editing software, scale-up the **long side** of image to either 256, 512, 1024 pixels, depending on the overall size of the original and how much detail is desired in the re-paint. Save it as PNG.
  * Save scaled images to an organized project folder.
@@ -41,7 +41,7 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
   
 ![](https://ow0p0q.ch.files.1drv.com/y4mIHWWUHy586IqYMDsQDpFzsgqxoF_CoTNL-kWc3VB5TV1_NCr6bF0bXVQEXenZx-sYO2C83aATD4SHh86GRaC-eKFLGlIU8SrkmrAS4HdnIEdaAiZAB_jj7mQoXqjn-tuXaJ7xqxiE4_zlRQqM7dXFhmWphgVSMiwS_wCYx2priqNLXy6AzjcbjtOFOgOOlUJQ5M_NJbwMi9qPbnvrcZRxQ?width=660&height=401&cropmode=none)
 ---------------------------
-### Import scaled-up source file into ArtRage ###
+### 3. Import scaled-up source file into ArtRage ###
 * Start a New Painting in ArtRage - make the canvas size larger than the scaled-up image size so there is excess space on all sides.
 * Under _**File**_ menu select _**Import Image File to Layer**_ or use keyboard shortcut: `Control + Alt + I`.
 * Then duplicate this layer (paint on the duplicate layer so the original art remains unchanged).
@@ -50,7 +50,7 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
 * Save to the project directory's "PTG" folder  
      ![](https://og0p0q.ch.files.1drv.com/y4mh4tcJHiUQyt93S72tqPEL8OJKGybjJwKAps_wf8EhykoTv09CzHCSdtliZQpXBmfJIDLElU5xvtF_pau5j9hyl5cU7mR8xOLG-mM9STqLO6L1PUIJdDa3N0C_2qvmphoXM0F3M0z5Q9htUM4nt0cf5oXrXrbP0FA8ERyPiJ9LdqRG8t79o4vllBt-S1aJLEhO5yeOttsh6nELnduF9A4yw?width=239&height=256&cropmode=none)
 
-### Digitally Paint in ArtRage ###
+### 4. Digitally Paint in ArtRage ###
 I'm not going to go into detail about how to paint with ArtRage, rather I am just including some notes on my process pertinent to this project such as custom brush settings.
 * I use a Wacom Intus Pro tablet. 
 * I paint using Chalk and Air Brush, and occasionally Ink Pen tools.
@@ -69,7 +69,7 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
 * Crop the bottom of the image in Photoshop so it's not Feathered like the rest, a hard edge is desired for the bottom.
 * Scale the final image so it's longest side is either 256, 512, 1024, 2048 and preserve the aspect ratio.
 * Save final image as PNG file type.
-### Copy final image into DFUnity folder ###
+### 5. Place final image into DFUnity folder ###
 * Place final image into the DFUnity folder: `\DaggerfallUnity_Data\StreamingAssets\Textures`
 * Rename final image in compliance with naming convention for textures.
   * example:  **504_16-0**
