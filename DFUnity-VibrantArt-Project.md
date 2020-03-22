@@ -13,11 +13,11 @@ I am a hobby artist working in both traditional and digital media.
 * [ArtRage](https://www.artrage.com/) (digital painting)
 
 #### Process Overview:
-1. [Acquire source files for repainting](https://github.com/jman0war/DFUnity-ReTextureProject/wiki/Acquire-Source-Files-for-Repainting).
-2. [Scale source files](https://github.com/jman0war/DFUnity-ReTextureProject/wiki/Acquire-Source-Files-for-Repainting#scale-source-files-in-photoshop).
-3. [Import source files into ArtRage](https://github.com/jman0war/DFUnity-ReTextureProject/wiki/Digital-Painting-in-ArtRage#import-scaled-up-source-file-into-artrage).
-4. [Digitally Paint](https://github.com/jman0war/DFUnity-ReTextureProject/wiki/Digital-Painting-in-ArtRage#digitally-paint-in-artrage).
-5. [Place painted files into DFUnity](https://github.com/jman0war/DFUnity-ReTextureProject/wiki/Digital-Painting-in-ArtRage#copy-final-image-into-dfunity-folder).
+1. Acquire source files for repainting
+2. Scale source files
+3. Import source files into ArtRage
+4. Digitally Paint
+5. Place painted files into DFUnity
 -------------------------
 ### Acquire Source Files for Repainting
 
@@ -83,6 +83,7 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
   * |504|_16|-0|
     |:-----|:----:|:----:|
     |Texture Set Number|The number of the image within the set|Frame number if animated|
+  * Run DFUnity and you should see the new repainted images.
 
 
 
