@@ -69,6 +69,7 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
 * Crop the bottom of the image in Photoshop so it's not Feathered like the rest, a hard edge is desired for the bottom.
 * Scale the final image so it's longest side is either 256, 512, 1024, 2048 and preserve the aspect ratio.
 * Save final image as PNG file type.
+----------------------------
 ### 5. Place final image into DFUnity folder ###
 * Place final image into the DFUnity folder: `\DaggerfallUnity_Data\StreamingAssets\Textures`
 * Rename final image in compliance with naming convention for textures.
