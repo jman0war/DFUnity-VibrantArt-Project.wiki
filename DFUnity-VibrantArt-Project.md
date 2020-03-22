@@ -1,6 +1,6 @@
 #### Description
-[DFUnity](https://dfworkshop.net) is a project rebuilding _The Elder Scrolls II - Daggerfall_ into Unity. 
-In a nutshell I scale-up and repaint many 2D Sprites from the PC game _Daggerfall_, and place them into DFUnity. As a contributor this wiki documents my process.
+[DFUnity](https://dfworkshop.net) is a project rebuilding the 1996 PC game: _The Elder Scrolls II - Daggerfall_ into the Unity game engine. 
+In a nutshell I scale-up and repaint many of the 2D Sprites from the _Daggerfall_, and place them into DFUnity. As a contributor this wiki documents my process.
 
 #### About
 I am a hobby artist working in both traditional and digital media.  
