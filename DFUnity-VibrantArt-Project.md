@@ -42,8 +42,6 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
 ![](https://ow0p0q.ch.files.1drv.com/y4mIHWWUHy586IqYMDsQDpFzsgqxoF_CoTNL-kWc3VB5TV1_NCr6bF0bXVQEXenZx-sYO2C83aATD4SHh86GRaC-eKFLGlIU8SrkmrAS4HdnIEdaAiZAB_jj7mQoXqjn-tuXaJ7xqxiE4_zlRQqM7dXFhmWphgVSMiwS_wCYx2priqNLXy6AzjcbjtOFOgOOlUJQ5M_NJbwMi9qPbnvrcZRxQ?width=660&height=401&cropmode=none)
 ---------------------------
 ### Digital Painting in ArtRage ###
-
-### Process ###  
 * Import the scaled-up image into ArtRage.  
 * Digitally re-paint.
 * Prepare repainted image for inclusion into DFUnity.
@@ -83,7 +81,7 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
   * |504|_16|-0|
     |:-----|:----:|:----:|
     |Texture Set Number|The number of the image within the set|Frame number if animated|
-  * Run DFUnity and you should see the new repainted images.
+* Run DFUnity and you should see the new repainted images.
 
 
 
