@@ -30,7 +30,7 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
 
    ![DFImagingExportfiles](https://ya9vgq.ch.files.1drv.com/y4mA4KOIHLJD5MGrk-b6h0jIfNssTo_7OIH2QVTTsrd-4kO1kOu6SyEaaKviIWoH9xEi7xdfet0u15WQHh1hgd-JpbtLHQxQvprDMe6N61hYwwNNlTCi_iQu2AotUroa32WELKeOzplCIT__e9j5e05i3hOufmA3E4fxANaUZiFe7FjAEgVlkREdDOtF3oss_8WtTRkZdHD4wstkAqdWvkDJA?width=660&height=406&cropmode=none)  
   
-
+-------------------------
 
 ### 2. Scale source files in Photoshop ###
 
@@ -49,7 +49,7 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
 * Rename Layers as desired.
 * Save to the project directory's "PTG" folder  
      ![](https://og0p0q.ch.files.1drv.com/y4mh4tcJHiUQyt93S72tqPEL8OJKGybjJwKAps_wf8EhykoTv09CzHCSdtliZQpXBmfJIDLElU5xvtF_pau5j9hyl5cU7mR8xOLG-mM9STqLO6L1PUIJdDa3N0C_2qvmphoXM0F3M0z5Q9htUM4nt0cf5oXrXrbP0FA8ERyPiJ9LdqRG8t79o4vllBt-S1aJLEhO5yeOttsh6nELnduF9A4yw?width=239&height=256&cropmode=none)
-
+------------------------
 ### 4. Digitally Paint in ArtRage ###
 I'm not going to go into detail about how to paint with ArtRage, rather I am just including some notes on my process pertinent to this project such as custom brush settings.
 * I use a Wacom Intus Pro tablet. 
