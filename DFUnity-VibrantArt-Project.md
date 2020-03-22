@@ -13,7 +13,7 @@ I am a hobby artist working in both traditional and digital media.
 * [ArtRage](https://www.artrage.com/) (digital painting)
 
 #### Process Overview:
-1. View and Export source files for repainting
+1. [View and Export source files for repainting](https://github.com/jman0war/DFUnity-VibrantArt-Project/wiki/DFUnity-VibrantArt-Project#1-view-and-export-source-files)
 2. Scale source files
 3. Import source files into ArtRage
 4. Digitally Paint
