@@ -69,7 +69,7 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
 * Save final image as PNG file type.
 ----------------------------
 ### 5. Place final image into DFUnity folder ###
-* Place final image into the DFUnity folder: `\DaggerfallUnity_Data\StreamingAssets\Textures`
+* Place final image into the DFUnity folder: `...\DaggerfallUnity_Data\StreamingAssets\Textures`
 * Rename final image in compliance with naming convention for textures.
   * example:  **504_16-0**
   * |504|_16|-0|
