@@ -13,19 +13,15 @@ I am a hobby artist working in both traditional and digital media.
 * [ArtRage](https://www.artrage.com/) (digital painting)
 
 #### Process Overview:
-1. Acquire source files for repainting
+1. View and Export source files for repainting
 2. Scale source files
 3. Import source files into ArtRage
 4. Digitally Paint
 5. Place final images into DFUnity
 -------------------------
-### 1. Acquire Source Files for Repainting
 
-View and export Daggerfall image source files using [DFImaging](https://www.dfworkshop.net/downloads/daggerfall-imaging/).   
-Scale them and save them into project directory.
-
-#### Export source files ####
-  * Open DFImaging, navigate to the source files, select an entire directory or multiple-select specific images and export.  
+### 1. View and Export source files ###
+  * Open [DFImaging](https://www.dfworkshop.net/downloads/daggerfall-imaging/), navigate to the source files, select an entire directory or multiple-select specific images and export.  
 In this example I selected the entire directory _Texture.504_ and am exporting them into a local folder.
 
    ![DFImagingExportfiles](https://ya9vgq.ch.files.1drv.com/y4mA4KOIHLJD5MGrk-b6h0jIfNssTo_7OIH2QVTTsrd-4kO1kOu6SyEaaKviIWoH9xEi7xdfet0u15WQHh1hgd-JpbtLHQxQvprDMe6N61hYwwNNlTCi_iQu2AotUroa32WELKeOzplCIT__e9j5e05i3hOufmA3E4fxANaUZiFe7FjAEgVlkREdDOtF3oss_8WtTRkZdHD4wstkAqdWvkDJA?width=660&height=406&cropmode=none)  
