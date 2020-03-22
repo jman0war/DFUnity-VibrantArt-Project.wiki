@@ -41,11 +41,6 @@ In this example I selected the entire directory _Texture.504_ and am exporting t
   
 ![](https://ow0p0q.ch.files.1drv.com/y4mIHWWUHy586IqYMDsQDpFzsgqxoF_CoTNL-kWc3VB5TV1_NCr6bF0bXVQEXenZx-sYO2C83aATD4SHh86GRaC-eKFLGlIU8SrkmrAS4HdnIEdaAiZAB_jj7mQoXqjn-tuXaJ7xqxiE4_zlRQqM7dXFhmWphgVSMiwS_wCYx2priqNLXy6AzjcbjtOFOgOOlUJQ5M_NJbwMi9qPbnvrcZRxQ?width=660&height=401&cropmode=none)
 ---------------------------
-### Digital Painting in ArtRage ###
-* Import the scaled-up image into ArtRage.  
-* Digitally re-paint.
-* Prepare repainted image for inclusion into DFUnity.
-
 ### Import scaled-up source file into ArtRage ###
 * Start a New Painting in ArtRage - make the canvas size larger than the scaled-up image size so there is excess space on all sides.
 * Under _**File**_ menu select _**Import Image File to Layer**_ or use keyboard shortcut: `Control + Alt + I`.
