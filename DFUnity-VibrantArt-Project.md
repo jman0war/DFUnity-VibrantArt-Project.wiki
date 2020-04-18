@@ -59,7 +59,10 @@ I'm not going to go into detail about how to paint with ArtRage, rather I am jus
 ![](https://nw0p0q.ch.files.1drv.com/y4m0kJMtuPjpJHw_ESeiA_0bnSPg2ubb_Arb7cA1QHjt5sDqfBoAVMRCCy6Bep1FWzNWsRfpYmcsHZA6WTSbc6VfM-VfPfAAaJFaUf5xfijilstCOTnIvNFhK3ekgzLoGj0A39DajrhhfDYy461uwjztWJQxqqTwm-2X-hDyhwY7EDu0363X1UihIhISgGpAWIyg-785hLLWgkLLsCvHVZa7A?width=660&height=276&cropmode=none)
 * Leafy Tree Leaves (Sticker Spray Tool)  
 ![](https://ng0p0q.ch.files.1drv.com/y4m4JYo_zjjEoLl5rH5M5D6gMKaVjNIynO3b1vl_LqRfdFs4iX0v7F0ndLS5Y4Eyw7k3VaTh5206MddNEa0U8SIQhItk2yfCsqFBPif1oo57vrgiRKpMN3evgHNVHSgkxzf5oH5lZCe11PDXz3SEoX0j7Wuixhiv5-9D1Gw5z2MhETzHx0x8Dsejprmq2f6F-LvUdKQbcjsWzdjAYP5qM1F_A?width=660&height=276&cropmode=none)
-
+* Moss (Sticker Spray Tool) - not pictured.
+   * Art Brush 7 for blotchy areas.
+   * Art Brush 3 for a more stringy look.
+   * Dotsy brush for highlights.
 #### Prepare repainted image for DFUnity ####
 * Cut-out painted image in ArtRage using the _Select_ tool (Feather setting at 1%)  
 ![](https://nq0p0q.ch.files.1drv.com/y4m7E-8sFYy3CgeZoHrY9i1jLxPliu1uMFW4ARqMWWAYE1RVno_9zijUyD29FHldAVRgMfE97gzceisMD1CS2Fne_Y_ii-MAvlSfQDkh5uobxW7I33lE_XcXfbmA7kyMw8gQv4CrYkN6kgXWkcCv2PHGWBIB0r9ziZirzw4K40oOB_heXlWFlf0-ZRnG7doP2bf0-a_h8LAd4Thh7KWGOwJdg?width=660&height=489&cropmode=none)
